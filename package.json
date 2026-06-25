@@ -1,0 +1,27 @@
+{
+  "name": "proyectofinalnode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graciela1990/ProyectoFinalNode.git"
+  },
+  "keywords": [],
+  "author": "Graciela Elizabeth Gomez",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/graciela1990/ProyectoFinalNode/issues"
+  },
+  "homepage": "https://github.com/graciela1990/ProyectoFinalNode#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
